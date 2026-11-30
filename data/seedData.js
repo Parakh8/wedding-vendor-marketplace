@@ -101,7 +101,7 @@ export const seedUsers = [
     password: "$2a$10$kpcfL2FLEAD76a5NbY4xzuuSalBohdYowhBcxbvakdrnBFtmcU8Ce", // 'Kittu@891617'
     role: "admin",
     phone: "+91 98100 11223",
-    avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80",
+    avatar: "/admin-avatar.jpg",
     weddingDate: null,
     city: "New Delhi",
     createdAt: new Date("2025-01-01"),
@@ -113,7 +113,7 @@ export const seedUsers = [
     password: "$2a$10$wE9l1qYJj5Kq7Z4q6l6w6u1Z6q5x2v8m4b9x3k2c1j0h8g7f6e5d", // 'password123'
     role: "admin",
     phone: "+91 98100 11223",
-    avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80",
+    avatar: "/admin-avatar.jpg",
     weddingDate: null,
     city: "New Delhi",
     createdAt: new Date("2025-01-01"),

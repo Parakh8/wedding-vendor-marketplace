@@ -128,17 +128,24 @@ export default function AdminDashboardPage() {
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-8">
       {/* Admin Title Header */}
       <div className="bg-gradient-to-r from-stone-900 via-stone-800 to-stone-950 text-white rounded-3xl p-6 sm:p-10 shadow-xl flex flex-col md:flex-row md:items-center justify-between gap-6">
-        <div className="space-y-2">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-rose-500/20 text-rose-300 border border-rose-500/30">
-            <ShieldCheck className="w-3.5 h-3.5 text-rose-400" />
-            Platform Control Center
+        <div className="flex flex-col sm:flex-row sm:items-center gap-5">
+          <img
+            src={user?.avatar || '/admin-avatar.jpg'}
+            alt={user?.name || 'Admin'}
+            className="w-20 h-20 rounded-2xl object-cover border-2 border-amber-400 shadow-lg ring-4 ring-white/10"
+          />
+          <div className="space-y-1.5">
+            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-rose-500/20 text-rose-300 border border-rose-500/30">
+              <ShieldCheck className="w-3.5 h-3.5 text-rose-400" />
+              Primary Platform Administrator
+            </div>
+            <h1 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight">
+              {user?.name || 'Parakh Tyagi (Admin)'}
+            </h1>
+            <p className="text-xs sm:text-sm text-stone-300">
+              {user?.email || 'parakhtyagi8218@gmail.com'} • Supervise registered couples, verify vendor accounts, and manage marketplace operations.
+            </p>
           </div>
-          <h1 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight">
-            Administrator Console
-          </h1>
-          <p className="text-xs sm:text-sm text-stone-300">
-            Supervise registered couples, verify wedding vendor accounts, moderate reviews, and monitor booking operations.
-          </p>
         </div>
       </div>
 

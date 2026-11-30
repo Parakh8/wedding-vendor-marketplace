@@ -7,7 +7,7 @@
       "password": "$2a$10$kpcfL2FLEAD76a5NbY4xzuuSalBohdYowhBcxbvakdrnBFtmcU8Ce",
       "role": "admin",
       "phone": "+91 98100 11223",
-      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80",
+      "avatar": "/admin-avatar.jpg",
       "weddingDate": null,
       "city": "New Delhi",
       "createdAt": "2025-01-01T00:00:00.000Z"
@@ -19,7 +19,7 @@
       "password": "$2a$10$wE9l1qYJj5Kq7Z4q6l6w6u1Z6q5x2v8m4b9x3k2c1j0h8g7f6e5d",
       "role": "admin",
       "phone": "+91 98100 11223",
-      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80",
+      "avatar": "/admin-avatar.jpg",
       "weddingDate": null,
       "city": "New Delhi",
       "createdAt": "2025-01-01T00:00:00.000Z"
@@ -104,6 +104,18 @@
       "city": "delhi",
       "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=400&q=80",
       "createdAt": "2026-11-29T14:10:55.153Z"
+    },
+    {
+      "_id": "user_1796024842594",
+      "name": "kapil mehta",
+      "email": "kapilmehta@gmail.com",
+      "password": "$2a$10$Pc.hlxxQc8nX0IrEBo0mXefsTF.O/SA1RLN5KEKmbJbfIckpcVSeq",
+      "role": "customer",
+      "phone": "8218473035",
+      "weddingDate": "2000-08-08",
+      "city": "Delhi",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=400&q=80",
+      "createdAt": "2026-11-30T07:47:22.594Z"
     }
   ],
   "vendors": [
@@ -685,6 +697,71 @@
   ],
   "bookings": [
     {
+      "_id": "book_1796025696609",
+      "customer": "user_admin_parakh",
+      "vendor": "ven_08",
+      "eventDate": "2026-12-05",
+      "serviceName": "Handcrafted Pure Silk Zardozi Bridal Lehenga",
+      "budget": 120000,
+      "guestCount": 350,
+      "notes": "i want something new",
+      "status": "pending",
+      "createdAt": "2026-11-30T08:01:36.609Z",
+      "updatedAt": "2026-11-30T08:01:36.609Z"
+    },
+    {
+      "_id": "book_1796025312035",
+      "customer": "user_1796024842594",
+      "vendor": "ven_02",
+      "eventDate": "2026-12-05",
+      "serviceName": "Lakeside Heritage Lawn & Royal Banquet",
+      "budget": 1200000,
+      "guestCount": 350,
+      "notes": "want white roses for guests welcome hjvdjvfjsdvgfcdvcdvshjsd",
+      "status": "pending",
+      "createdAt": "2026-11-30T07:55:12.035Z",
+      "updatedAt": "2026-11-30T07:55:12.035Z"
+    },
+    {
+      "_id": "book_1796025266623",
+      "customer": "user_1796024842594",
+      "vendor": "ven_02",
+      "eventDate": "2026-12-05",
+      "serviceName": "Lakeside Heritage Lawn & Royal Banquet",
+      "budget": 1200000,
+      "guestCount": 350,
+      "notes": "want white roses for guests welcome",
+      "status": "pending",
+      "createdAt": "2026-11-30T07:54:26.623Z",
+      "updatedAt": "2026-11-30T07:54:26.623Z"
+    },
+    {
+      "_id": "book_1796025159902",
+      "customer": "user_1796024842594",
+      "vendor": "ven_02",
+      "eventDate": "2026-12-05",
+      "serviceName": "Lakeside Heritage Lawn & Royal Banquet",
+      "budget": 1200000,
+      "guestCount": 350,
+      "notes": "want white roses for guests welcome",
+      "status": "pending",
+      "createdAt": "2026-11-30T07:52:39.902Z",
+      "updatedAt": "2026-11-30T07:52:39.902Z"
+    },
+    {
+      "_id": "book_1796024987318",
+      "customer": "user_1796024842594",
+      "vendor": "ven_02",
+      "eventDate": "2026-12-05",
+      "serviceName": "Lakeside Heritage Lawn & Royal Banquet",
+      "budget": 1200000,
+      "guestCount": 350,
+      "notes": "want white roses for guests welcome",
+      "status": "pending",
+      "createdAt": "2026-11-30T07:49:47.318Z",
+      "updatedAt": "2026-11-30T07:49:47.318Z"
+    },
+    {
       "_id": "book_01",
       "customer": "user_customer_01",
       "vendor": "ven_01",
@@ -866,6 +943,22 @@
       "expenses": [],
       "createdAt": "2026-11-29T14:11:00.799Z",
       "updatedAt": "2026-11-29T14:11:00.799Z"
+    },
+    {
+      "_id": "bud_1796024843720",
+      "customer": "user_1796024842594",
+      "totalBudget": 3500000,
+      "expenses": [],
+      "createdAt": "2026-11-30T07:47:23.720Z",
+      "updatedAt": "2026-11-30T07:47:23.720Z"
+    },
+    {
+      "_id": "bud_1796025521499",
+      "customer": "user_admin_parakh",
+      "totalBudget": 3500000,
+      "expenses": [],
+      "createdAt": "2026-11-30T07:58:41.499Z",
+      "updatedAt": "2026-11-30T07:58:41.499Z"
     }
   ],
   "wishlists": [
